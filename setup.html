@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Setup | It's a Snap</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="setup-wrap">
+    <header class="setup-header">
+      <p class="setup-eyebrow">YOUR MOMENT, YOUR STYLE</p>
+      <h1>LET'S SET THE SCENE!</h1>
+      <p>Customize your photobooth experience.</p>
+    </header>
+
+    <form id="setupForm">
+
+      <section class="setup-section">
+        <div class="setup-section-heading">
+          <h2>01. YOUR THEME</h2>
+          <span>VINTAGE MEETS COOL</span>
+        </div>
+
+        <p class="setup-description">
+          A perfect blend of classic vintage style and cool modern details.
+        </p>
+
+        <div class="theme-preview-section">
+          <div class="preview-heading">
+            <span class="preview-kicker">YOUR SELECTED DESIGN</span>
+            <strong id="previewThemeName">VINTAGE + COOL</strong>
+            <span id="previewLayoutName">CLASSIC STRIP · 2 PHOTOS</span>
+          </div>
+
+          <div class="preview-stage">
+            <div class="mini-strip" id="themePreview"
+              data-theme="vintage" data-layout="classic">
+              <div class="mini-strip-inner">
+                <div class="mini-strip-top">
+                  <span class="mini-brand">IT'S A SNAP</span>
+                  <span class="mini-edition" id="previewEdition">COLLECT MOMENTS</span>
+                </div>
+
+                <div class="mini-photos" id="previewPhotos">
+                  <div class="mini-photo photo-one"><span>01</span></div>
+                  <div class="mini-photo photo-two"><span>02</span></div>
+                </div>
+
+                <div class="mini-strip-bottom">
+                  <span class="mini-script" id="previewTitle">Collect moments, not things.</span>
+                  <span class="mini-strip-date">YOUR PHOTO DATE</span>
+                  <strong>IT'S A SNAP</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="setup-section">
+        <div class="setup-section-heading">
+          <h2>02. CHOOSE YOUR LAYOUT</h2>
+          <span>HOW YOUR PHOTOS APPEAR</span>
+        </div>
+
+        <div class="layout-grid">
+          <button type="button" class="layout-option selected" data-layout="classic">
+            <div class="layout-preview layout-preview-strip">
+              <i></i><i></i><i></i><i></i>
+            </div>
+            <strong>CLASSIC STRIP</strong>
+            <small>Photos arranged vertically</small>
+          </button>
+
+          <button type="button" class="layout-option" data-layout="grid">
+            <div class="layout-preview layout-preview-grid">
+              <i></i><i></i><i></i><i></i>
+            </div>
+            <strong>GRID COLLAGE</strong>
+            <small>Photos arranged in columns</small>
+          </button>
+        </div>
+      </section>
+
+      <section class="setup-section">
+        <div class="setup-section-heading">
+          <h2>03. PHOTO DETAILS</h2>
+          <span>ALMOST READY</span>
+        </div>
+
+        <div class="setup-details">
+          <label class="setup-field">
+            <span>Number of Photos</span>
+            <select id="photoCount" required>
+              <option value="2">2 Photos</option>
+              <option value="4">4 Photos</option>
+              <option value="6">6 Photos</option>
+            </select>
+          </label>
+
+          <label class="setup-field">
+            <span>Photo Date</span>
+            <input type="date" id="photoDate" required>
+          </label>
+        </div>
+      </section>
+
+      <button class="start-setup" type="submit">LET'S SNAP!</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

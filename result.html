@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Photo Strip | It's a Snap</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <main class="page result-page">
+    <section class="result-container">
+      <p class="eyebrow">MEMORIES DEVELOPED</p>
+      <h1 class="section-title">Your moments, saved.</h1>
+      <p class="muted-text">Here's your very own vintage photo strip.</p>
+
+      <div class="strip-preview paper-card">
+        <canvas id="stripCanvas"></canvas>
+      </div>
+
+      <div class="download-actions">
+        <button id="downloadPNG" class="primary-button">DOWNLOAD PNG</button>
+        <button id="downloadPDF" class="secondary-button">READY TO PRINT · PDF</button>
+      </div>
+
+      <p class="print-note">
+        PNG saves one photo strip. Print-ready PDF includes two copies
+        on a 4 × 6 inch page.
+      </p>
+
+      <a href="index.html" id="startOver" class="back-link start-over">← Start Over</a>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

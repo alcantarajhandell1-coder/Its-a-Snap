@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#493729">
+  <title>Camera | It's a Snap</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page camera-page">
+    <section class="camera-layout">
+      <div class="camera-heading">
+        <a href="setup.html" class="back-link">← Back</a>
+        <p class="eyebrow">READY, SET, SNAP</p>
+        <h1 class="section-title">Make it a moment.</h1>
+        <p class="muted-text" id="progressText">Photo 1 of 4</p>
+      </div>
+
+      <div class="camera-card paper-card">
+        <div class="camera-frame">
+          <video id="cameraVideo" autoplay playsinline muted></video>
+          <div id="countdown" class="countdown hidden"></div>
+          <div id="cameraMessage" class="camera-message">Starting camera...</div>
+
+          <div id="captureReview" class="capture-review hidden">
+            <div class="review-card">
+              <p class="review-kicker">YOUR LATEST SHOT</p>
+              <h2 class="review-title">Is this the one?</h2>
+              <div class="review-photo-wrap">
+                <img id="reviewPhoto" class="review-photo" alt="Captured photo preview">
+              </div>
+              <p class="review-caption">CHECK YOUR PHOTO BEFORE CONTINUING</p>
+              <div class="review-actions">
+                <button id="retakeButton" class="review-retake" type="button">↻ RETAKE</button>
+                <button id="confirmPhotoButton" class="review-confirm" type="button">✓ USE PHOTO</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button id="captureButton" class="shutter-button" disabled type="button">
+          <span class="shutter-inner"></span>
+        </button>
+        <p class="shutter-caption">TAP TO CAPTURE</p>
+
+        <div class="filter-section">
+          <p class="filter-heading">FILTERS · SWIPE SIDEWAYS →</p>
+          <div class="filter-list">
+            <button class="filter-option active" data-filter="original" type="button"><span class="filter-circle filter-original"></span><span class="filter-name">Original</span></button>
+            <button class="filter-option" data-filter="vivid" type="button"><span class="filter-circle filter-vivid"></span><span class="filter-name">Vivid</span></button>
+            <button class="filter-option" data-filter="vividWarm" type="button"><span class="filter-circle filter-vivid-warm"></span><span class="filter-name">Vivid Warm</span></button>
+            <button class="filter-option" data-filter="vividCool" type="button"><span class="filter-circle filter-vivid-cool"></span><span class="filter-name">Vivid Cool</span></button>
+            <button class="filter-option" data-filter="dramatic" type="button"><span class="filter-circle filter-dramatic"></span><span class="filter-name">Dramatic</span></button>
+            <button class="filter-option" data-filter="dramaticWarm" type="button"><span class="filter-circle filter-dramatic-warm"></span><span class="filter-name">Dramatic Warm</span></button>
+            <button class="filter-option" data-filter="dramaticCool" type="button"><span class="filter-circle filter-dramatic-cool"></span><span class="filter-name">Dramatic Cool</span></button>
+            <button class="filter-option" data-filter="mono" type="button"><span class="filter-circle filter-mono"></span><span class="filter-name">Mono</span></button>
+            <button class="filter-option" data-filter="silvertone" type="button"><span class="filter-circle filter-silver"></span><span class="filter-name">Silvertone</span></button>
+            <button class="filter-option" data-filter="noir" type="button"><span class="filter-circle filter-noir"></span><span class="filter-name">Noir</span></button>
+            <button class="filter-option" data-filter="vintage" type="button"><span class="filter-circle filter-vintage"></span><span class="filter-name">Vintage</span></button>
+            <button class="filter-option" data-filter="warm" type="button"><span class="filter-circle filter-warm"></span><span class="filter-name">Warm</span></button>
+            <button class="filter-option" data-filter="cool" type="button"><span class="filter-circle filter-cool"></span><span class="filter-name">Cool</span></button>
+            <button class="filter-option" data-filter="blush" type="button"><span class="filter-circle filter-blush"></span><span class="filter-name">Blush</span></button>
+            <button class="filter-option" data-filter="fade" type="button"><span class="filter-circle filter-fade"></span><span class="filter-name">Fade</span></button>
+            <button class="filter-option" data-filter="bright" type="button"><span class="filter-circle filter-bright"></span><span class="filter-name">Bright</span></button>
+            <button class="filter-option" data-filter="matte" type="button"><span class="filter-circle filter-matte"></span><span class="filter-name">Matte</span></button>
+            <button class="filter-option" data-filter="chrome" type="button"><span class="filter-circle filter-chrome"></span><span class="filter-name">Chrome</span></button>
+            <button class="filter-option" data-filter="instant" type="button"><span class="filter-circle filter-instant"></span><span class="filter-name">Instant</span></button>
+          </div>
+        </div>
+
+        <div class="captured-section">
+          <div class="captured-heading">
+            <p class="filter-heading">CONFIRMED PHOTOS</p>
+            <span id="capturedCount">0 / 4</span>
+          </div>
+          <div id="capturedPreviews" class="captured-previews"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
